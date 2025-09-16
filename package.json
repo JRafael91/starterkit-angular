@@ -1,0 +1,63 @@
+{
+  "name": "angular-kickstarter",
+  "version": "0.0.0",
+  "scripts": {
+    "ng": "ng",
+    "start": "ng serve",
+    "build": "ng build",
+    "watch": "ng build --watch --configuration development",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:watchAll": "jest --watchAll",
+    "test:coverage": "jest --coverage",
+    "serve:ssr:angular-kickstarter": "node dist/angular-kickstarter/server/server.mjs",
+    "prettier:check": "prettier --check .",
+    "prettier:write": "prettier --write .",
+    "lint": "ng lint",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "prepare": "husky",
+    "lint-staged": "lint-staged"
+  },
+  "private": true,
+  "dependencies": {
+    "@angular/common": "^20.1.0",
+    "@angular/compiler": "^20.1.0",
+    "@angular/core": "^20.1.0",
+    "@angular/forms": "^20.1.0",
+    "@angular/platform-browser": "^20.1.0",
+    "@angular/platform-server": "^20.1.0",
+    "@angular/router": "^20.1.0",
+    "@angular/ssr": "^20.1.5",
+    "express": "^5.1.0",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.3.0"
+  },
+  "devDependencies": {
+    "@angular-builders/jest": "^20.0.0",
+    "@angular-eslint/builder": "20.1.1",
+    "@angular/build": "^20.1.5",
+    "@angular/cli": "^20.1.5",
+    "@angular/compiler-cli": "^20.1.0",
+    "@eslint/js": "^9.29.0",
+    "@types/express": "^5.0.1",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^20.17.19",
+    "angular-eslint": "20.1.1",
+    "eslint": "^9.29.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.4",
+    "husky": "^9.1.7",
+    "jest-preset-angular": "^15.0.0",
+    "lint-staged": "^16.1.5",
+    "prettier": "3.6.2",
+    "ts-node": "^10.9.2",
+    "typescript": "~5.8.2",
+    "typescript-eslint": "8.34.1"
+  },
+  "lint-staged": {
+    "src/**/*.ts": ["prettier --write", "eslint"],
+    "src/**/*.html": ["prettier --write", "eslint"],
+    "src/**/*.css": ["prettier --write"]
+  }
+}
